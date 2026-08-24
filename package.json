@@ -1,0 +1,8 @@
+{
+  "name": "elerevize",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Web elerevize.cz — Martin Novotný, revize elektro a hromosvodů",
+  "engines": { "node": ">=20" }
+}

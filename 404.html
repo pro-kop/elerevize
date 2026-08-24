@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stránka nenalezena — Elerevize</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0e1013">
+<link rel="icon" href="/assets/img/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<style>
+  .e404{min-height:100svh;display:grid;place-items:center;padding:40px 0;position:relative;z-index:1}
+  .e404__in{text-align:center;max-width:56ch}
+  .e404__logo{width:56px;height:56px;margin:0 auto 32px;filter:drop-shadow(0 0 18px rgba(88,150,207,.3))}
+  .e404__code{
+    display:inline-flex;align-items:center;gap:9px;margin-bottom:20px;padding:7px 15px;border-radius:99px;
+    border:1px solid var(--line-2);background:var(--surf-2);
+    font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);
+  }
+  .e404__h{font-size:clamp(30px,5.4vw,52px);line-height:1.06;font-weight:600;letter-spacing:-.04em;margin-bottom:18px}
+  .e404__p{color:var(--dim);font-size:clamp(15.5px,1.5vw,17.5px);line-height:1.68;margin-bottom:34px}
+  .e404__cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+  .e404__links{
+    display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:38px;
+    padding-top:26px;border-top:1px solid var(--line);
+  }
+  .e404__links a{
+    padding:8px 14px;border-radius:9px;border:1px solid var(--line);background:var(--surf);
+    font-size:13.5px;color:var(--dim);transition:border-color .3s,color .3s,background .3s;
+  }
+  .e404__links a:hover{border-color:var(--acc-b);color:var(--txt);background:#243040}
+  @media (max-width:420px){.e404__cta .btn{width:100%}}
+</style>
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="ambient" aria-hidden="true"><span class="orb orb--1"></span><span class="orb orb--2"></span></div>
+
+<main class="e404">
+  <div class="wrap e404__in">
+    <a href="/" aria-label="Elerevize — domů">
+      <img class="e404__logo" src="/assets/img/logo.png" alt="Elerevize" width="56" height="56">
+    </a>
+
+    <span class="e404__code"><span class="pulse" aria-hidden="true"></span>Chyba 404</span>
+
+    <h1 class="e404__h">Tahle stránka <span class="hl">neexistuje</span>.</h1>
+
+    <p class="e404__p">Web jsme nedávno předělali a některé staré adresy zanikly.
+      Všechno — služby, ceník i kontakt — najdete na jedné stránce.</p>
+
+    <div class="e404__cta">
+      <a href="/" class="btn btn--lg"><span>Přejít na úvod</span>
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="tel:+420725986509" class="btn btn--ghost btn--lg"><span>+420 725 986 509</span></a>
+    </div>
+
+    <nav class="e404__links" aria-label="Rychlé odkazy">
+      <a href="/#sluzby">Služby a ceník</a>
+      <a href="/#postup">Jak to probíhá</a>
+      <a href="/#technik">Technik</a>
+      <a href="/#reference">Reference</a>
+      <a href="/#poptavka">Poptávka</a>
+    </nav>
+  </div>
+</main>
+
+</body>
+</html>

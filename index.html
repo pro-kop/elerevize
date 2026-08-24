@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elerevize — Martin Novotný | Revize elektro a hromosvodů</title>
+<meta name="description" content="Revize elektrických zařízení, hromosvodů, elektroinstalace a montáž přípojek. Revizní technik Martin Novotný — Mladá Boleslav, Liberec, Semily, Jičín, Jablonec n. N. Rychlé termíny, čitelné revizní zprávy.">
+<meta name="theme-color" content="#0e1013">
+<link rel="canonical" href="https://elerevize.cz/">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="Elerevize">
+<meta property="og:title" content="Elerevize — Martin Novotný | Revize elektro a hromosvodů">
+<meta property="og:description" content="Revize elektrických zařízení, hromosvodů, elektroinstalace a montáž přípojek. Liberecký a Středočeský kraj.">
+<meta property="og:url" content="https://elerevize.cz/">
+<meta property="og:image" content="https://elerevize.cz/assets/img/og.png">
+
+<link rel="icon" href="assets/img/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</head>
+<body>
+
+<!-- ═══════════════ GRAIN + AMBIENT ═══════════════ -->
+<div class="grain" aria-hidden="true"></div>
+<div class="ambient" aria-hidden="true"><span class="orb orb--1"></span><span class="orb orb--2"></span></div>
+
+<a href="#hlavni" class="skip">Přejít na obsah</a>
+
+<!-- ═══════════════ HEADER ═══════════════ -->
+<header class="hdr" id="hdr">
+  <div class="hdr__inner">
+    <a href="#top" class="hdr__logo" aria-label="Elerevize — domů">
+      <img src="assets/img/logo.png" alt="Elerevize" width="40" height="40" fetchpriority="high">
+    </a>
+
+    <nav class="hdr__nav" aria-label="Hlavní navigace">
+      <a href="#sluzby" class="navlink"><span class="navlink__n">01</span>Služby</a>
+      <a href="#postup" class="navlink"><span class="navlink__n">02</span>Postup</a>
+      <a href="#technik" class="navlink"><span class="navlink__n">03</span>Technik</a>
+      <a href="#reference" class="navlink"><span class="navlink__n">04</span>Reference</a>
+      <a href="#hodnoceni" class="navlink"><span class="navlink__n">05</span>Hodnocení</a>
+    </nav>
+
+    <div class="hdr__act">
+      <a href="tel:+420725986509" class="hdr__tel" data-magnetic>
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+        <span data-tel-text>+420 725 986 509</span>
+      </a>
+      <a href="#poptavka" class="btn btn--sm" data-magnetic><span>Poptávka</span></a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobnav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="hdr__progress" aria-hidden="true"><i id="progress"></i></div>
+</header>
+
+<!-- ═══════════════ MOBILE NAV ═══════════════ -->
+<div class="mobnav" id="mobnav" hidden>
+  <nav aria-label="Mobilní navigace">
+    <a href="#sluzby"><em>01</em>Služby</a>
+    <a href="#postup"><em>02</em>Postup</a>
+    <a href="#technik"><em>03</em>Technik</a>
+    <a href="#reference"><em>04</em>Reference</a>
+    <a href="#hodnoceni"><em>05</em>Hodnocení</a>
+    <a href="#poptavka"><em>06</em>Poptávka</a>
+  </nav>
+  <a href="tel:+420725986509" class="mobnav__tel" data-tel-text>+420 725 986 509</a>
+</div>
+
+<main id="hlavni">
+<span id="top"></span>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section class="hero">
+  <canvas class="hero__grid" id="grid" aria-hidden="true"></canvas>
+  <div class="hero__glow" aria-hidden="true"></div>
+
+  <div class="wrap hero__inner">
+    <div class="hero__badge reveal">
+      <span class="pulse" aria-hidden="true"></span>
+      Volné termíny
+    </div>
+
+    <h1 class="hero__h1">
+      <span class="line reveal" style="--d:.05s">Aby vás v noci</span>
+      <span class="line reveal" style="--d:.15s">budil jen <span class="hl" data-scramble="budík">budík</span><span class="dot">.</span></span>
+    </h1>
+
+    <p class="hero__p reveal" style="--d:.3s">
+      Revize elektrických zařízení, hromosvodů a elektroinstalací pro obce, firmy,
+      bytová družstva i rodinné domy na Mladoboleslavsku, Liberecku, Semilsku,
+      Jičínsku a Jablonecku.
+    </p>
+
+    <div class="hero__cta reveal" style="--d:.38s">
+      <a href="#poptavka" class="btn btn--lg" data-magnetic><span>Nezávazná poptávka</span>
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="#sluzby" class="btn btn--ghost btn--lg" data-magnetic><span>Ceník služeb</span></a>
+    </div>
+
+    <dl class="stats reveal" style="--d:.46s">
+      <div class="stat"><dt>Let v oboru</dt><dd><span data-count="8">0</span></dd></div>
+      <div class="stat"><dt>Revizí ročně</dt><dd><span data-count="40">0</span><i>+</i></dd></div>
+      <div class="stat"><dt>Revizní zpráva do</dt><dd><span data-count="5">0</span><i>dnů</i></dd></div>
+      <div class="stat"><dt>Reakce do</dt><dd><span data-count="24">0</span><i>hod</i></dd></div>
+    </dl>
+  </div>
+
+  <div class="hero__scroll" aria-hidden="true"><span></span></div>
+</section>
+
+<div class="sep" aria-hidden="true"><i></i></div>
+
+<!-- ═══════════════ SLUŽBY ═══════════════ -->
+<section class="sect" id="sluzby">
+  <div class="wrap">
+    <header class="shead reveal">
+      <span class="slabel"><i>01</i>Služby a ceník</span>
+      <h2 class="h2">Co dělám a <span class="hl">za kolik</span></h2>
+      <p class="lede">Ceny jsou uvedené bez DPH — nejsem plátce. Přesnou cenu potvrdím po krátkém
+        telefonátu, kdy zjistím rozsah, a odsouhlasíme si ji dřív, než začnu pracovat.
+        Žádné položky, které se objeví až na faktuře.</p>
+    </header>
+
+    <div class="pricelist" data-pricelist>
+
+      <div class="pgroup reveal">
+        <h3 class="pgroup__t"><span class="pgroup__ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.1 12.9a1 1 0 0 0 .8 1.6H11l-1 7.5 8.9-10.9a1 1 0 0 0-.8-1.6H12l1-7.5Z"/></svg>
+        </span>Revize</h3>
+        <ul class="prows">
+          <li class="prow"><div class="prow__n">Revize bytové jednotky<em>Kompletní revize elektroinstalace</em></div><span class="prow__lead" aria-hidden="true"></span><div class="prow__p"><b>2 500</b> Kč</div></li>
+          <li class="prow"><div class="prow__n">Revize rodinného domu<em>Revize hlavního rozvaděče + celkové elektro</em></div><span class="prow__lead" aria-hidden="true"></span><div class="prow__p"><b>5 000</b> Kč</div></li>
+          <li class="prow"><div class="prow__n">Menší rekonstrukce<em>Částečná revize po zásahu do elektroinstalace</em></div><span class="prow__lead" aria-hidden="true"></span><div class="prow__p"><b>2 000</b> Kč</div></li>
+          <li class="prow"><div class="prow__n">Elektro přípojka<em>Např. novostavby, připojení k distribuční síti</em></div><span class="prow__lead" aria-hidden="true"></span><div class="prow__p"><b>1 500</b> Kč</div></li>
+          <li class="prow"><div class="prow__n">Hromosvody — rodinný dům</div><span class="prow__lead" aria-hidden="true"></span><div class="prow__p"><b>1 500</b> Kč</div></li>
+          <li class="prow"><div class="prow__n">Hromosvody — ostatní objekty</div><span class="prow__lead" aria-hidden="true"></span><div class="prow__p"><b>800</b> Kč / svod</div></li>
+          <li class="prow"><div class="prow__n">Spotřebiče a elektrické nářadí<em>Dle počtu kusů</em></div><span class="prow__lead" aria-hidden="true"></span><div class="prow__p">od <b>30</b> Kč / ks</div></li>
+        </ul>
+        <p class="pgroup__note">Uvedené ceny jsou orientační, výsledná cena se může lišit podle rozsahu
+          instalace, typu objektu nebo požadavků na revizní zprávu. Výslednou cenu si vždy společně
+          odsouhlasíme před zahájením prací.</p>
+      </div>
+
+      <div class="pgroup reveal">
+        <h3 class="pgroup__t"><span class="pgroup__ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 9h.01M15 9h.01M8 15h8"/></svg>
+        </span>Elektroinstalace a montáže</h3>
+        <ul class="prows">
+          <li class="prow"><div class="prow__n">Elektroinstalace rodinného domu<em>Návrhy, konzultace, realizace i revize</em></div><span class="prow__lead" aria-hidden="true"></span><div class="prow__p"><span class="prow__ind">Individuálně</span></div></li>
+          <li class="prow"><div class="prow__n">Elektroinstalace bytových domů<em>Návrhy, konzultace, realizace i revize</em></div><span class="prow__lead" aria-hidden="true"></span><div class="prow__p"><span class="prow__ind">Individuálně</span></div></li>
+          <li class="prow"><div class="prow__n">Elektroinstalace kancelářských prostor<em>Kompletní instalace elektřiny do kanceláří</em></div><span class="prow__lead" aria-hidden="true"></span><div class="prow__p"><span class="prow__ind">Individuálně</span></div></li>
+          <li class="prow"><div class="prow__n">Rekonstrukce elektroinstalací<em>Byty, domy, garáže a dílny — částečné i kompletní</em></div><span class="prow__lead" aria-hidden="true"></span><div class="prow__p"><span class="prow__ind">Individuálně</span></div></li>
+          <li class="prow"><div class="prow__n">Domovní a bytové přípojky<em>Realizace přípojek k distribuční síti</em></div><span class="prow__lead" aria-hidden="true"></span><div class="prow__p"><span class="prow__ind">Individuálně</span></div></li>
+          <li class="prow"><div class="prow__n">Rekonstrukce HDS<em>Hlavní domovní skříň, rozvodné skříně, výměny jističů</em></div><span class="prow__lead" aria-hidden="true"></span><div class="prow__p"><span class="prow__ind">Individuálně</span></div></li>
+          <li class="prow"><div class="prow__n">Instalace a rozvody HDO<em>Hromadné dálkové ovládání, připojení spotřebičů — „noční proud“</em></div><span class="prow__lead" aria-hidden="true"></span><div class="prow__p"><span class="prow__ind">Individuálně</span></div></li>
+          <li class="prow"><div class="prow__n">Instalace a rekonstrukce osvětlení<em>Dle aktuálních hygienických norem</em></div><span class="prow__lead" aria-hidden="true"></span><div class="prow__p"><span class="prow__ind">Individuálně</span></div></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="ptravel reveal">
+      <span class="ptravel__ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h1.5l1.6-4.6A2 2 0 0 1 8 11h8a2 2 0 0 1 1.9 1.4L19.5 17H21"/><path d="M3 17v2.5h3V17M18 17v2.5h3V17M6.5 17h11"/><circle cx="7.5" cy="14.5" r=".6"/><circle cx="16.5" cy="14.5" r=".6"/></svg>
+      </span>
+      <div class="ptravel__t"><b>Doprava do 10 km zdarma</b>
+        <span>Nad 10 km se ke konečné ceně připočítá dopravné 12 Kč/km.</span></div>
+      <div class="ptravel__p">0 Kč</div>
+    </div>
+
+    <div class="pnote reveal">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-5M12 8h.01"/></svg>
+      <p>Nevidíte svou zakázku? Napište mi ji do poptávky — <b>ocením zdarma</b> a do 24 hodin se ozvu.</p>
+      <a href="#poptavka" class="btn btn--sm btn--ghost" data-magnetic><span>Napsat poptávku</span></a>
+    </div>
+  </div>
+</section>
+
+<div class="sep" aria-hidden="true"><i></i></div>
+
+<!-- ═══════════════ POSTUP ═══════════════ -->
+<section class="sect" id="postup">
+  <div class="wrap">
+    <header class="shead reveal">
+      <span class="slabel"><i>02</i>Jak to probíhá</span>
+      <h2 class="h2">Čtyři kroky, <span class="hl">žádné překvapení</span></h2>
+    </header>
+
+    <ol class="steps">
+      <li class="step reveal" style="--d:0s"><span class="step__n">01</span>
+        <h3>Ozvete se</h3><p>Telefonem nebo formulářem. Zjistím rozsah, typ objektu a co přesně potřebujete doložit.</p></li>
+      <li class="step reveal" style="--d:.08s"><span class="step__n">02</span>
+        <h3>Termín a cena</h3><p>Dostanete pevnou cenu a termín. Ne odhad, který se cestou zdvojnásobí.</p></li>
+      <li class="step reveal" style="--d:.16s"><span class="step__n">03</span>
+        <h3>Měření na místě</h3><p>Přijedu s kalibrovanými přístroji. Prohlídka, měření, zkoušky. U běžného domu půl dne.</p></li>
+      <li class="step reveal" style="--d:.24s"><span class="step__n">04</span>
+        <h3>Revizní zpráva</h3><p>Do pár dnů v ruce — v PDF i papírově. Závady srozumitelně popsané, s návrhem řešení.</p></li>
+    </ol>
+  </div>
+</section>
+
+<div class="sep" aria-hidden="true"><i></i></div>
+
+<!-- ═══════════════ TECHNIK ═══════════════ -->
+<section class="sect" id="technik">
+  <div class="wrap">
+    <div class="tech">
+      <div class="tech__media reveal">
+        <div class="tech__frame">
+          <img src="assets/img/martin-novotny.jpg" alt="Martin Novotný, revizní technik" width="500" height="500" loading="lazy">
+          <span class="tech__scan" aria-hidden="true"></span>
+        </div>
+        <div class="tech__tag"><span class="pulse" aria-hidden="true"></span>Martin Novotný — revizní technik</div>
+      </div>
+
+      <div class="tech__body">
+        <span class="slabel reveal"><i>03</i>Kdo to dělá</span>
+        <h2 class="h2 reveal">Jeden technik. <span class="hl">Jedno číslo.</span> Žádné dispečinky.</h2>
+        <p class="reveal">Revizím a elektroinstalacím se věnuji přes deset let. Pracuji sám — což znamená,
+          že člověk, se kterým se domluvíte po telefonu, je ten samý, který k vám přijede,
+          změří to a podepíše zprávu. Nic se cestou neztratí.</p>
+        <p class="reveal">Dělám pro obce, bytová družstva, stavební firmy i lidi, co si postavili dům
+          a potřebují ho zkolaudovat. Rozsah zakázky nerozhoduje o tom, jestli se ozvu.</p>
+
+        <ul class="chips reveal">
+          <li>Osvědčení revizního technika<em>E2/A dle vyhl. 50/1978 Sb.</em></li>
+          <li>Kalibrované přístroje<em>Pravidelná kalibrace</em></li>
+          <li>Pojištění odpovědnosti<em>Kryje škodu při zásahu</em></li>
+          <li>Pět okresů<em>MB · Liberec · Semily · Jičín · Jablonec n. N.</em></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="sep" aria-hidden="true"><i></i></div>
+
+<!-- ═══════════════ REFERENCE ═══════════════ -->
+<section class="sect sect--tight" id="reference">
+  <div class="wrap">
+    <header class="shead shead--center reveal">
+      <span class="slabel"><i>04</i>Reference</span>
+      <h2 class="h2">Pro koho <span class="hl">pracuji</span></h2>
+      <p class="lede">Obce, bytová družstva a firmy, které se ke mně vracejí i po letech.</p>
+    </header>
+  </div>
+
+  <div class="marquee reveal" role="group" aria-label="Loga klientů">
+    <div class="marquee__track" data-marquee>
+      <div class="marquee__set">
+        <span class="mlogo"><img src="assets/img/reference/Entry-engineering.png" alt="Entry Engineering" width="140" height="40" loading="lazy"></span>
+        <span class="mlogo"><img src="assets/img/reference/obec-bosen.png" alt="Obec Boseň" width="140" height="40" loading="lazy"></span>
+        <span class="mlogo"><img src="assets/img/reference/obec-kacanovy.png" alt="Obec Kacanovy" width="140" height="40" loading="lazy"></span>
+        <span class="mlogo"><img src="assets/img/reference/obec-modrisice.png" alt="Obec Modřišice" width="140" height="40" loading="lazy"></span>
+        <span class="mlogo"><img src="assets/img/reference/obec-zdar.png" alt="Obec Žďár" width="140" height="40" loading="lazy"></span>
+        <span class="mlogo"><img src="assets/img/reference/termil.png" alt="Termil, stavební společnost" width="140" height="40" loading="lazy"></span>
+        <span class="mlogo"><img src="assets/img/reference/Turnovske-bytove-druzstvo.png" alt="Turnovské bytové družstvo" width="140" height="40" loading="lazy"></span>
+        <span class="mlogo"><img src="assets/img/reference/visnovsky-a-susser.png" alt="Višňovský a Süsser s.r.o." width="140" height="40" loading="lazy"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="galhead reveal">
+      <h3 class="h3">Ukázky z <span class="hl">realizací</span></h3>
+      <p>Fotky z vlastních zakázek — přípojky, rozvaděče, hlavní domovní skříně a měření.
+        Kliknutím se fotografie zvětší.</p>
+    </div>
+
+    <ul class="gal">
+        <li class="shot reveal" style="--d:0.00s">
+          <button type="button" class="shot__btn" data-full="assets/img/prace/hds-zapojeni.jpg" data-full-webp="assets/img/prace/hds-zapojeni.webp" data-lb="0" aria-label="Zvětšit fotografii: Zapojení hlavní domovní skříně">
+            <picture>
+              <source srcset="assets/img/prace/hds-zapojeni-t.webp" type="image/webp">
+              <img src="assets/img/prace/hds-zapojeni-t.jpg" alt="Zapojení hlavní domovní skříně — Detail zapojení HDS — jištění, uzemnění, popis vývodů" width="700" height="875" loading="lazy" decoding="async">
+            </picture>
+            <span class="shot__ov" aria-hidden="true">
+              <span class="shot__t">Zapojení hlavní domovní skříně</span>
+              <span class="shot__d">Detail zapojení HDS — jištění, uzemnění, popis vývodů</span>
+            </span>
+            <span class="shot__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg>
+            </span>
+          </button>
+        </li>
+        <li class="shot reveal" style="--d:0.05s">
+          <button type="button" class="shot__btn" data-full="assets/img/prace/pripojkova-skrin-novostavba.jpg" data-full-webp="assets/img/prace/pripojkova-skrin-novostavba.webp" data-lb="1" aria-label="Zvětšit fotografii: Přípojková skříň u novostavby">
+            <picture>
+              <source srcset="assets/img/prace/pripojkova-skrin-novostavba-t.webp" type="image/webp">
+              <img src="assets/img/prace/pripojkova-skrin-novostavba-t.jpg" alt="Přípojková skříň u novostavby — Osazení a zapojení přípojkového pilíře" width="700" height="875" loading="lazy" decoding="async">
+            </picture>
+            <span class="shot__ov" aria-hidden="true">
+              <span class="shot__t">Přípojková skříň u novostavby</span>
+              <span class="shot__d">Osazení a zapojení přípojkového pilíře</span>
+            </span>
+            <span class="shot__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg>
+            </span>
+          </button>
+        </li>
+        <li class="shot reveal" style="--d:0.10s">
+          <button type="button" class="shot__btn" data-full="assets/img/prace/vykop-pripojka.jpg" data-full-webp="assets/img/prace/vykop-pripojka.webp" data-lb="2" aria-label="Zvětšit fotografii: Výkop pro elektro přípojku">
+            <picture>
+              <source srcset="assets/img/prace/vykop-pripojka-t.webp" type="image/webp">
+              <img src="assets/img/prace/vykop-pripojka-t.jpg" alt="Výkop pro elektro přípojku — Trasa přípojky od pilíře k objektu" width="700" height="875" loading="lazy" decoding="async">
+            </picture>
+            <span class="shot__ov" aria-hidden="true">
+              <span class="shot__t">Výkop pro elektro přípojku</span>
+              <span class="shot__d">Trasa přípojky od pilíře k objektu</span>
+            </span>
+            <span class="shot__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg>
+            </span>
+          </button>
+        </li>
+        <li class="shot reveal" style="--d:0.15s">
+          <button type="button" class="shot__btn" data-full="assets/img/prace/termokamera.jpg" data-full-webp="assets/img/prace/termokamera.webp" data-lb="3" aria-label="Zvětšit fotografii: Kontrola termokamerou">
+            <picture>
+              <source srcset="assets/img/prace/termokamera-t.webp" type="image/webp">
+              <img src="assets/img/prace/termokamera-t.jpg" alt="Kontrola termokamerou — Měření oteplení spojů při revizi" width="700" height="875" loading="lazy" decoding="async">
+            </picture>
+            <span class="shot__ov" aria-hidden="true">
+              <span class="shot__t">Kontrola termokamerou</span>
+              <span class="shot__d">Měření oteplení spojů při revizi</span>
+            </span>
+            <span class="shot__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg>
+            </span>
+          </button>
+        </li>
+        <li class="shot reveal" style="--d:0.20s">
+          <button type="button" class="shot__btn" data-full="assets/img/prace/pokladka-pripojky.jpg" data-full-webp="assets/img/prace/pokladka-pripojky.webp" data-lb="4" aria-label="Zvětšit fotografii: Pokládka kabelu do výkopu">
+            <picture>
+              <source srcset="assets/img/prace/pokladka-pripojky-t.webp" type="image/webp">
+              <img src="assets/img/prace/pokladka-pripojky-t.jpg" alt="Pokládka kabelu do výkopu — Uložení do chráničky a zásyp dle normy" width="700" height="875" loading="lazy" decoding="async">
+            </picture>
+            <span class="shot__ov" aria-hidden="true">
+              <span class="shot__t">Pokládka kabelu do výkopu</span>
+              <span class="shot__d">Uložení do chráničky a zásyp dle normy</span>
+            </span>
+            <span class="shot__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg>
+            </span>
+          </button>
+        </li>
+        <li class="shot reveal" style="--d:0.25s">
+          <button type="button" class="shot__btn" data-full="assets/img/prace/skrine-dokonceno.jpg" data-full-webp="assets/img/prace/skrine-dokonceno.webp" data-lb="5" aria-label="Zvětšit fotografii: Dokončené přípojkové skříně">
+            <picture>
+              <source srcset="assets/img/prace/skrine-dokonceno-t.webp" type="image/webp">
+              <img src="assets/img/prace/skrine-dokonceno-t.jpg" alt="Dokončené přípojkové skříně — Předání po dokončení montáže" width="700" height="875" loading="lazy" decoding="async">
+            </picture>
+            <span class="shot__ov" aria-hidden="true">
+              <span class="shot__t">Dokončené přípojkové skříně</span>
+              <span class="shot__d">Předání po dokončení montáže</span>
+            </span>
+            <span class="shot__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg>
+            </span>
+          </button>
+        </li>
+        <li class="shot reveal" style="--d:0.30s">
+          <button type="button" class="shot__btn" data-full="assets/img/prace/zimni-realizace.jpg" data-full-webp="assets/img/prace/zimni-realizace.webp" data-lb="6" aria-label="Zvětšit fotografii: Realizace v zimních podmínkách">
+            <picture>
+              <source srcset="assets/img/prace/zimni-realizace-t.webp" type="image/webp">
+              <img src="assets/img/prace/zimni-realizace-t.jpg" alt="Realizace v zimních podmínkách — Přípojkové skříně, zimní montáž" width="700" height="875" loading="lazy" decoding="async">
+            </picture>
+            <span class="shot__ov" aria-hidden="true">
+              <span class="shot__t">Realizace v zimních podmínkách</span>
+              <span class="shot__d">Přípojkové skříně, zimní montáž</span>
+            </span>
+            <span class="shot__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg>
+            </span>
+          </button>
+        </li>
+        <li class="shot reveal" style="--d:0.35s">
+          <button type="button" class="shot__btn" data-full="assets/img/prace/kabel-chranicka.jpg" data-full-webp="assets/img/prace/kabel-chranicka.webp" data-lb="7" aria-label="Zvětšit fotografii: Kabel v chráničce">
+            <picture>
+              <source srcset="assets/img/prace/kabel-chranicka-t.webp" type="image/webp">
+              <img src="assets/img/prace/kabel-chranicka-t.jpg" alt="Kabel v chráničce — Uložení kabelu před zásypem" width="700" height="875" loading="lazy" decoding="async">
+            </picture>
+            <span class="shot__ov" aria-hidden="true">
+              <span class="shot__t">Kabel v chráničce</span>
+              <span class="shot__d">Uložení kabelu před zásypem</span>
+            </span>
+            <span class="shot__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg>
+            </span>
+          </button>
+        </li>
+    </ul>
+  </div>
+</section>
+
+<div class="sep" aria-hidden="true"><i></i></div>
+
+<!-- ═══════════════ HODNOCENÍ ═══════════════ -->
+<section class="sect" id="hodnoceni">
+  <div class="wrap">
+    <header class="shead shead--center reveal">
+      <span class="slabel"><i>05</i>Hodnocení</span>
+      <h2 class="h2">Co říkají <span class="hl">zákazníci</span></h2>
+      <p class="lede">Recenze jsou veřejné a ověřené — nekopíruji je sem, můžete si je přečíst přímo u zdroje.</p>
+    </header>
+
+    <!-- ▼▼▼ Odkazy jsou reálné. PLACEHOLDER: doplnit skutečné hodnocení a počet recenzí ▼▼▼ -->
+    <div class="proof">
+      <a class="pcard reveal" href="https://www.firmy.cz/detail/13638923-ele-revize-martin-novotny-zdar.html#hodnoceni" data-proof target="_blank" rel="noopener noreferrer">
+        <span class="pcard__glow" aria-hidden="true"></span>
+        <span class="pcard__brand">Firmy.cz</span>
+        <span class="pcard__score"><b data-count="5" data-dec="1">0</b><span class="pcard__of">/ 5</span></span>
+        <span class="pcard__stars" aria-label="Hodnocení 5 z 5">★★★★★</span>
+        <span class="pcard__meta">Profil živnostníka na Firmy.cz</span>
+        <span class="pcard__go">Zobrazit recenze
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </span>
+      </a>
+
+      <a class="pcard reveal" href="https://mapy.com/cs/?source=firm&amp;id=13638923&amp;firmBadge=1" data-proof target="_blank" rel="noopener noreferrer" style="--d:.1s">
+        <span class="pcard__glow" aria-hidden="true"></span>
+        <span class="pcard__brand">Mapy.cz</span>
+        <span class="pcard__score"><b data-count="5" data-dec="1">0</b><span class="pcard__of">/ 5</span></span>
+        <span class="pcard__stars" aria-label="Hodnocení 5 z 5">★★★★★</span>
+        <span class="pcard__meta">Firemní zápis na Mapy.cz</span>
+        <span class="pcard__go">Zobrazit recenze
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </span>
+      </a>
+    </div>
+    <!-- ▲▲▲ /PLACEHOLDER ▲▲▲ -->
+  </div>
+</section>
+
+<div class="sep" aria-hidden="true"><i></i></div>
+
+<!-- ═══════════════ POPTÁVKA ═══════════════ -->
+<section class="sect" id="poptavka">
+  <div class="wrap">
+    <div class="form">
+      <div class="form__aside">
+        <span class="slabel reveal"><i>06</i>Poptávka</span>
+        <h2 class="h2 reveal">Napište mi, <span class="hl">ozvu se do 24 h</span></h2>
+        <p class="reveal">Stačí pár řádků o tom, co potřebujete. Když bude něco nejasné, zavolám.
+          Poptávka je nezávazná a nic nestojí.</p>
+
+        <ul class="contacts reveal">
+          <li><span>Telefon</span><a href="tel:+420725986509" data-tel-text>+420 725 986 509</a></li>
+          <li><span>E-mail</span><a href="mailto:martin.novotny@elerevize.cz">martin.novotny@elerevize.cz</a></li>
+          <li><span>Působnost</span><b>Mladá Boleslav · Liberec · Semily<br>Jičín · Jablonec nad Nisou</b></li>
+          <li><span>Provozní doba</span><b>Po–Pá 8:00–17:00<br><span style="font-weight:400;color:var(--mute)">víkendy dle domluvy</span></b></li>
+        </ul>
+      </div>
+
+      <form class="form__box reveal" id="poptavkaForm" novalidate>
+        <div class="form__glow" aria-hidden="true"></div>
+
+        <div class="field">
+          <label for="f-name">Jméno a příjmení <i>*</i></label>
+          <input type="text" id="f-name" name="name" autocomplete="name" required maxlength="80" placeholder="Jan Novák">
+          <span class="err" data-err="name"></span>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="f-phone">Telefon <i>*</i></label>
+            <input type="tel" id="f-phone" name="phone" autocomplete="tel" required maxlength="30" placeholder="+420 777 123 456">
+            <span class="err" data-err="phone"></span>
+          </div>
+          <div class="field">
+            <label for="f-email">E-mail <i>*</i></label>
+            <input type="email" id="f-email" name="email" autocomplete="email" required maxlength="120" placeholder="jan@firma.cz">
+            <span class="err" data-err="email"></span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="f-msg">Zpráva <em>nepovinné</em></label>
+          <textarea id="f-msg" name="message" rows="4" maxlength="2000" placeholder="Typ objektu, co potřebujete zrevidovat, přibližný termín…"></textarea>
+          <span class="err" data-err="message"></span>
+        </div>
+
+        <!-- honeypot -->
+        <div class="hp" aria-hidden="true"><label>Nevyplňujte<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+        <div class="field field--cap">
+          <div class="cf-turnstile" data-sitekey="TURNSTILE_SITE_KEY" data-theme="dark" data-language="cs"></div>
+          <span class="err" data-err="captcha"></span>
+        </div>
+
+        <button type="submit" class="btn btn--lg btn--full" id="submitBtn" data-magnetic>
+          <span>Odeslat poptávku</span>
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+
+        <p class="form__note">Odesláním souhlasíte se zpracováním údajů pro účely vyřízení poptávky.
+          Údaje nepředávám třetím stranám.</p>
+
+        <div class="form__status" id="formStatus" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer class="ftr">
+  <div class="wrap ftr__inner">
+    <div class="ftr__brand">
+      <img src="assets/img/logo.png" alt="Elerevize" width="44" height="44" loading="lazy">
+      <p>Revize elektrických zařízení, hromosvodů a elektroinstalace.<br>Mladá Boleslav · Liberec · Semily · Jičín · Jablonec n. N.</p>
+    </div>
+
+    <nav class="ftr__nav" aria-label="Patička">
+      <a href="#sluzby">Služby</a>
+      <a href="#postup">Postup</a>
+      <a href="#technik">Technik</a>
+      <a href="#reference">Reference</a>
+      <a href="#hodnoceni">Hodnocení</a>
+      <a href="#poptavka">Poptávka</a>
+    </nav>
+
+    <div class="ftr__meta">
+      <a href="tel:+420725986509" data-tel-text>+420 725 986 509</a>
+      <a href="mailto:martin.novotny@elerevize.cz">martin.novotny@elerevize.cz</a>
+      <span>Martin Novotný · IČO 21515051</span>
+      <span>Neplátce DPH</span>
+    </div>
+  </div>
+  <div class="wrap ftr__bottom">
+    <span>© <span id="year">2026</span> Martin Novotný — elerevize.cz</span>
+    <a href="#top" class="ftr__up">Nahoru
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+    </a>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Electrician",
+  "name": "Elerevize — Martin Novotný",
+  "url": "https://elerevize.cz/",
+  "image": "https://elerevize.cz/assets/img/logo.png",
+  "telephone": "+420725986509",
+  "email": "martin.novotny@elerevize.cz",
+  "address": { "@type": "PostalAddress", "addressLocality": "Žďár", "addressRegion": "Liberecký kraj", "addressCountry": "CZ" },
+  "openingHours": "Mo-Fr 08:00-17:00",
+  "areaServed": ["okres Mladá Boleslav","okres Liberec","okres Semily","okres Jičín","okres Jablonec nad Nisou"],
+  "description": "Revize elektrických zařízení, revize hromosvodů, montáž přípojek a elektroinstalace."
+}
+</script>
+
+
+<!-- ═══════════════ LIGHTBOX ═══════════════ -->
+<div class="lb" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Zvětšená fotografie">
+  <button type="button" class="lb__close" id="lbClose" aria-label="Zavřít">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+  </button>
+  <button type="button" class="lb__nav lb__nav--prev" id="lbPrev" aria-label="Předchozí fotografie">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18 9 12l6-6"/></svg>
+  </button>
+  <button type="button" class="lb__nav lb__nav--next" id="lbNext" aria-label="Další fotografie">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+  </button>
+
+  <figure class="lb__fig">
+    <img id="lbImg" src="" alt="">
+    <figcaption class="lb__cap">
+      <b id="lbTitle"></b>
+      <span id="lbDesc"></span>
+      <em id="lbCount"></em>
+    </figcaption>
+  </figure>
+</div>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
